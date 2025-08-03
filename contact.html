@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - IT Training Institute</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #2C3E50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    nav {
+      background-color: #f0f0f0;
+      padding: 10px 0;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-container {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      padding: 40px 20px 100px;
+    }
+
+    .form-box, .info-box {
+      flex: 1 1 400px;
+      max-width: 500px;
+      margin: 20px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      background-color: #f9f9f9;
+    }
+
+    h2 {
+      color: #2C3E50;
+      font-size: 24px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .form-box form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    textarea {
+      resize: vertical;
+      height: 120px;
+    }
+
+    button {
+      background-color: #1d8872;
+      color: white;
+      font-size: 16px;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #166b5a;
+    }
+
+    .info-box img {
+      width: 100%;
+      max-width: 350px;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    .info-box p {
+      font-size: 16px;
+      margin: 12px 0;
+      color: #333;
+      line-height: 1.5;
+    }
+
+    footer {
+      background-color: #091f35;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .contact-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <strong>IT Training Institute</strong>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="contact-container">
+    <!-- Left: Contact Form -->
+    <div class="form-box">
+      <h2>Send Message</h2>
+      <form>
+        <input type="text" name="name" placeholder="Your Name" required pattern="[A-Za-z\s]+" title="Only alphabets allowed">
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Right: Contact Info -->
+    <div class="info-box">
+      <h2>Get in Touch</h2>
+      <img src="contact.png" alt="Contact Illustration">
+      <p>📧 <strong>Email:</strong> info@yourinstitute.com</p>
+      <p>📞 <strong>Phone:</strong> +91 98765 43210</p>
+      <p style="text-align: left; font-size: 18px; margin: 10px 0;">
+  📍 <strong>Address:</strong>
+  ABC Road, XYZ Building,<br>
+  Kochi, Kerala - 682001
+</p>
+
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Your Institute. All rights reserved.
+  </footer>
+
+</body>
+</html>

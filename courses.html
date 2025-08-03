@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore trending IT courses like Python, Java, Data Science, MERN Stack, Cloud, and DevOps at our Kochi-based training institute." />
+  <meta name="keywords" content="IT Training, Python, Java, Data Science, MERN Stack, Cloud, DevOps, Kochi Courses" />
+  <meta name="author" content="IT Training Institute Kochi" />
+  <title>Trending Courses - IT Training Institute</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background-color: #2C3E50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    nav {
+      background-color: #f0f0f0;
+      padding: 10px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .content {
+      padding: 60px 20px 100px;
+      text-align: center;
+    }
+
+    .content h2 {
+      color: #2C3E50;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .course-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .course-item {
+      background-color: #f9f9f9;
+      border-left: 6px solid #1d8872;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      text-align: left;
+      height: 380px; /* Makes all course boxes square on most screens */
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .course-item h3 {
+      margin-top: 0;
+      color: #1d8872;
+      font-size: 20px;
+    }
+
+    .course-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+
+    .course-item p {
+      flex-grow: 1;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    footer {
+      background-color: #091f35;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    @media (max-width: 500px) {
+      .course-item {
+        height: auto; /* Allow height to adjust naturally for very small screens */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <strong>IT Training Institute</strong>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="register.html">Register</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="content">
+    <h2>Trending Courses</h2>
+    <div class="course-list">
+      <div class="course-item">
+        <h3>Python Full Stack Development</h3>
+        <img src="Python.jpg" alt="Python Course">
+        <p>Learn frontend and backend development using Python, Django, React, and more.</p>
+      </div>
+      <div class="course-item">
+        <h3>Java Enterprise Applications</h3>
+        <img src="java.jpeg" alt="Java Course">
+        <p>Master Java with Spring Boot, Hibernate, and build real-world enterprise applications.</p>
+      </div>
+      <div class="course-item">
+        <h3>Data Science & Machine Learning</h3>
+        <img src="data.webp" alt="Data Science Course">
+        <p>Hands-on projects using Python, pandas, scikit-learn, and deep learning tools.</p>
+      </div>
+      <div class="course-item">
+        <h3>MEAN / MERN Stack</h3>
+        <img src="mearn.jpeg" alt="MERN Stack Course">
+        <p>End-to-end JavaScript development with MongoDB, Express, Angular/React, and Node.js.</p>
+      </div>
+      <div class="course-item">
+        <h3>Cloud & DevOps</h3>
+        <img src="cloud.jpeg" alt="Cloud DevOps Course">
+        <p>AWS, Docker, Kubernetes, CI/CD pipelines for real-world DevOps deployment.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 IT Training Institute. All rights reserved.
+  </footer>
+
+</body>
+</html>
